@@ -1,5 +1,5 @@
 
-# 👋 Hi, I'm a Mobile & Web Developer
+# 👋 Hi, I'm Fedrix Medanis Sitorus as a Mobile & Web Developer
 
 Welcome to my GitHub Profile!
 
