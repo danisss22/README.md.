@@ -117,8 +117,8 @@ A personal developer portfolio website designed to showcase my profile, technica
 
 ## 📫 Connect With Me
 
-- GitHub: https://github.com/USERNAME
-- Email: YOUR_EMAIL
+- GitHub: https://github.com/danisss22 
+- Email: fedrixmedaniss@gmail.com
 
 ---
 
